@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Hassam Ahmad 👋
 
-<!--
-**hassamahmad649-dotcom/hassamahmad649-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Student | Python Developer | AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about building intelligent applications and solving real-world problems through programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying BS Computer Science
+- 🐍 Working with Python and C++
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌱 Continuously learning and building projects
+- 🎯 Interested in AI/ML and software development
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+- C++
+
+**AI & Machine Learning**
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- TensorFlow / CNN
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Google Colab
+- Streamlit
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| Brain Tumor Detection | CNN-based image classification project |
+| House Price Prediction | Machine Learning prediction project |
+| Nova AI | AI-powered chatbot |
+| Sentiment Analysis | NLP-based text analysis |
+| Student Management System | Python application |
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: [Hassam Ahmad](https://www.linkedin.com/in/hassam-ahmad-4b2666439/)
+
+---
+
+⭐ Thanks for visiting my profile!
